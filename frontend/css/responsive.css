@@ -1,0 +1,35 @@
+@media (max-width: 768px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .app-container {
+        padding: 10px;
+    }
+    
+    .auth-container {
+        margin: 20px auto;
+        padding: 20px;
+    }
+    
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .user-menu {
+        justify-content: center;
+    }
+    
+    .friend-request-card {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .friend-actions {
+        width: 100%;
+        justify-content: center;
+    }
+}
